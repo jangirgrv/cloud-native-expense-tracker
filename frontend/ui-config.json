@@ -1,0 +1,17 @@
+{
+  "appTitle": "Expense Tracker & Inventory Portal",
+  "subtitle": "3-Tier Cloud-Native Stack (JSON-Driven React + FastAPI + PostgreSQL)",
+  "currency": "₹",
+  "apiBaseUrl": "/api",
+  "fields": [
+    { "name": "name", "label": "Item / Expense name", "type": "text", "required": true },
+    { "name": "category", "label": "Category (e.g. Cloud, Food)", "type": "text", "required": true },
+    { "name": "amount", "label": "Amount", "type": "number", "step": "0.01", "required": true }
+  ],
+  "columns": [
+    { "key": "name", "label": "Name" },
+    { "key": "category", "label": "Category" },
+    { "key": "amount", "label": "Amount", "isCurrency": true }
+  ]
+}
+
